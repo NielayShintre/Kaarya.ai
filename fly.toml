@@ -1,6 +1,7 @@
 # Fly.io configuration for Kaarya.ai (Web App + LiveKit Voice Agent Worker)
 # Docs: https://fly.io/docs/reference/configuration/
 
+app = "kaarya-ai"
 primary_region = "sin"
 
 [build]
@@ -21,7 +22,7 @@ primary_region = "sin"
   [[http_service.checks]]
     interval = "30s"
     timeout = "5s"
-    grace_period = "15s"
+    grace_period = "30s"
     method = "GET"
     path = "/api/health"
 
