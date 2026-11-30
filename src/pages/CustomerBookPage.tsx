@@ -356,10 +356,12 @@ function LiveSessionView({
     void sendClientPacket({ type: 'select_slot', slot: id });
   };
 
+  const lastTranscriptText = transcriptions[transcriptions.length - 1]?.text;
+
   useEffect(() => {
     const el = transcriptBoxRef.current;
     if (el) el.scrollTop = el.scrollHeight;
-  }, [transcriptions.length]);
+  }, [transcriptions.length, lastTranscriptText]);
 
   const uiState: VoiceUiState = useMemo(() => {
     if (connectionState === ConnectionState.Connecting) return 'connecting';
