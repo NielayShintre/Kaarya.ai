@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <circle cx="60" cy="60" r="50" fill="#A5B59A" fill-opacity="0.25">
+    <animate attributeName="r" values="42;52;42" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="fill-opacity" values="0.35;0.14;0.35" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="60" cy="60" r="32" fill="#F8F6F1" stroke="#272824" stroke-width="2.5"/>
+  <rect x="52" y="42" width="16" height="26" rx="8" fill="#C47B53" stroke="#272824" stroke-width="2.2"/>
+  <path d="M44 58C44 66.8 51.2 74 60 74C68.8 74 76 66.8 76 58" stroke="#272824" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M60 74V82" stroke="#272824" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

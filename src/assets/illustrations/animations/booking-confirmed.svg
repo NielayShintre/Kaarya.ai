@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <circle cx="60" cy="60" r="48" fill="#A5B59A" fill-opacity="0.3"/>
+  <circle cx="60" cy="60" r="34" fill="#A5B59A" stroke="#272824" stroke-width="2.5"/>
+  <path d="M45 61L55 71L76 49" stroke="#272824" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="60" stroke-dashoffset="0">
+    <animate attributeName="stroke-dashoffset" from="60" to="0" dur="0.55s" fill="freeze"/>
+  </path>
+</svg>

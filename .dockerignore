@@ -1,0 +1,35 @@
+# Git & local agent folders
+.git
+.agents
+skills-lock.json
+
+# Environment & secrets (never bake into image)
+.env
+.env.*
+!.env.example
+
+# Python & Node build caches
+.venv
+__pycache__
+*.py[cod]
+.pytest_cache
+.ruff_cache
+node_modules
+dist
+dist-ssr
+
+# Runtime SQLite data & logs
+.data
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Non-runtime docs & tests
+tests
+scripts
+docs
+PRD.md
+implementation-plan.md
+README.md
+.DS_Store

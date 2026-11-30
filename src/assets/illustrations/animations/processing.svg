@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <circle cx="60" cy="60" r="44" fill="#88769C" fill-opacity="0.18"/>
+  <circle cx="60" cy="60" r="34" fill="#F8F6F1" stroke="#272824" stroke-width="2.5"/>
+  <circle cx="44" cy="60" r="5" fill="#272824">
+    <animate attributeName="cy" values="60;53;60" dur="0.9s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="60" cy="60" r="5" fill="#C47B53">
+    <animate attributeName="cy" values="60;53;60" dur="0.9s" begin="0.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="76" cy="60" r="5" fill="#88769C">
+    <animate attributeName="cy" values="60;53;60" dur="0.9s" begin="0.4s" repeatCount="indefinite"/>
+  </circle>
+</svg>

@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+:root {
+  --color-cream: #F8F6F1;
+  --color-charcoal: #272824;
+  --color-terracotta: #C47B53;
+  --color-terracotta-dark: #A55F39;
+  --color-sage: #A5B59A;
+  --color-sage-dark: #4E6143;
+  --color-sand: #EAE1D4;
+  --color-lavender: #88769C;
+  --color-surface: #FFFFFF;
+  --color-border: #DDD4C6;
+  --color-muted: #5F5E57;
+  --radius-card: 1.5rem;
+  --shadow-ink: 0 2px 0 rgba(39, 40, 36, 0.08);
+  --shadow-ink-sm: 0 1px 0 rgba(39, 40, 36, 0.08);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-charcoal);
+    font-family: 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: 'Plus Jakarta Sans', 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Subtle tactile paper-grain surface overlay */
+.kaarya-paper-bg {
+  background-color: var(--color-cream);
+  background-image: radial-gradient(rgba(39, 40, 36, 0.035) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+/* Tactile ink border & physical button press spell */
+.kaarya-card-ink {
+  box-shadow: var(--shadow-ink);
+}
+
+.kaarya-press {
+  box-shadow: 0 2px 0 rgba(39, 40, 36, 0.14);
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 140ms cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 150ms ease;
+}
+
+.kaarya-press:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 0 rgba(39, 40, 36, 0.16);
+}
+
+.kaarya-press:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: 0 0 0 rgba(39, 40, 36, 0.14);
+}
+
+/* Awakening Mic bars spell on CTA hover */
+@keyframes kaaryaWaveBar {
+  0%,
+  100% {
+    transform: scaleY(0.45);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.kaarya-wave-bar {
+  transform-origin: center;
+}
+
+.group:hover .kaarya-wave-bar-1 {
+  animation: kaaryaWaveBar 0.7s ease-in-out infinite;
+}
+.group:hover .kaarya-wave-bar-2 {
+  animation: kaaryaWaveBar 0.7s ease-in-out 0.12s infinite;
+}
+.group:hover .kaarya-wave-bar-3 {
+  animation: kaaryaWaveBar 0.7s ease-in-out 0.24s infinite;
+}
+
+/* State-driven waveform bars */
+@keyframes kaaryaPulseBar {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.kaarya-live-bar {
+  transform-origin: center;
+  animation: kaaryaPulseBar 0.9s ease-in-out infinite;
+}
+
+.lk-audio-bar-visualizer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.lk-audio-bar {
+  width: 6px;
+  min-height: 8px;
+  border-radius: 9999px;
+  background-color: var(--color-terracotta);
+  transition: height 120ms ease, background-color 150ms ease;
+}
+
+.lk-audio-bar[data-lk-highlighted='true'] {
+  background-color: var(--color-charcoal);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

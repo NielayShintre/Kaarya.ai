@@ -1,0 +1,31 @@
+# Environment files (never commit real secrets)
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Local demo / runtime data
+.data/
+*.db
+*.sqlite
+*.sqlite3
+
+# OS, Editor & Agent tooling
+.DS_Store
+Thumbs.db
+*.log
+.agents/
+skills-lock.json
